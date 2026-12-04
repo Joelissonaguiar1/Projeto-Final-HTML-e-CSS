@@ -1,1 +1,202 @@
 
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #100d18;
+    color: white;
+}
+
+/* CABEÇALHO */
+header {
+    background: linear-gradient(135deg, #6b21a8, #1d1529);
+    text-align: center;
+    padding: 90px 20px;
+}
+
+header h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+header p {
+    margin-bottom: 25px;
+    font-size: 18px;
+}
+
+.botao {
+    background-color: #a855f7;
+    color: white;
+    padding: 13px 25px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.botao:hover {
+    background-color: #7e22ce;
+}
+
+/* MENU */
+nav {
+    background-color: #21182e;
+    padding: 20px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #c084fc;
+}
+
+/* APRESENTAÇÃO */
+.apresentacao {
+    text-align: center;
+    padding: 55px 20px;
+}
+
+h2 {
+    color: #c084fc;
+    margin-bottom: 20px;
+}
+
+.apresentacao p,
+#sobre p {
+    max-width: 700px;
+    margin: auto;
+    line-height: 1.7;
+    color: #d1c7df;
+}
+
+/* GÊNEROS */
+#generos {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.subtitulo {
+    margin-bottom: 30px;
+    color: #b9a9ca;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.card {
+    background-color: #21182e;
+    width: 250px;
+    border-radius: 15px;
+    overflow: hidden;
+    border: 1px solid #49315e;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 5px 20px #a855f755;
+}
+
+.card img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+}
+
+.card h3 {
+    color: #c084fc;
+    margin: 15px;
+}
+
+.card p {
+    padding: 0 15px 20px;
+    color: #d1c7df;
+    line-height: 1.5;
+}
+
+/* CURIOSIDADES */
+#curiosidades {
+    background-color: #1d1529;
+    padding: 55px 20px;
+    text-align: center;
+}
+
+.curiosidades-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.curiosidade {
+    background-color: #30213f;
+    padding: 25px;
+    width: 280px;
+    border-radius: 12px;
+}
+
+.curiosidade h3 {
+    color: #d8b4fe;
+    margin-bottom: 15px;
+}
+
+.curiosidade p {
+    line-height: 1.6;
+}
+
+/* SOBRE */
+#sobre {
+    padding: 55px 20px;
+    text-align: center;
+}
+
+/* RODAPÉ */
+footer {
+    background-color: #1d1529;
+    text-align: center;
+    padding: 30px;
+    border-top: 2px solid #6b21a8;
+}
+
+footer h3 {
+    color: #c084fc;
+    margin-bottom: 12px;
+}
+
+footer p {
+    color: #b9a9ca;
+    margin: 8px;
+}
+
+/* CELULAR */
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 30px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+
+    .card {
+        width: 100%;
+        max-width: 350px;
+    }
+}
