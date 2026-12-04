@@ -1,37 +1,21 @@
-Nome do Projeto: "Dashboard de Clima e Hábitos Diários" (Weather & Habits Tracker)
-Uma página única (Single Page Application visual) que combina a previsão do tempo fictícia ou real com um painel de monitoramento de hábitos diários, tarefas e foco.
+🎵 Universo Musical
 
-🎯 Por que esse projeto é ótimo?
-Prática de Layout: Usa muito CSS Grid e Flexbox para organizar os blocos (cards) de forma responsiva.
+O Universo Musical é um site desenvolvido com HTML5 e CSS3, criado com o objetivo de apresentar diferentes gêneros musicais, compartilhar curiosidades e mostrar a importância da música na cultura e na conexão entre pessoas.
 
-Estilização Criativa: Permite explorar efeitos modernos como Glassmorphism (efeito vidro fosco), sombras suaves, modo escuro (Dark Mode) e ícones minimalistas.
+O projeto possui um design moderno, com tema escuro e detalhes em roxo, além de uma navegação simples e intuitiva.
 
-Componentes Reutilizáveis: Você vai criar vários blocos repetitivos (cards de hábitos, blocos de temperatura), o que treina muito bem a organização do seu CSS.
+✨ Funcionalidades
+Apresentação sobre a importância da música.
+Exibição de diferentes gêneros musicais, como Rock, Pop, Rap, Forró, Jazz, Samba, Eletrônica e Sertanejo.
+Seção com curiosidades musicais.
+Menu de navegação com links para as seções do site.
+Efeitos visuais ao passar o mouse sobre os elementos.
+Layout responsivo, adaptado para dispositivos móveis.
+🛠️ Tecnologias utilizadas
+HTML5 – Estruturação do conteúdo.
+CSS3 – Estilização, cores, efeitos e responsividade.
+🎯 Objetivo do projeto
 
-🧱 Estrutura da Página (O que vai ter no HTML):
-Menu Lateral ou Barra Superior (Sidebar/Navbar):
+Desenvolver uma página web informativa e visualmente agradável, explorando os conhecimentos de HTML e CSS e valorizando a diversidade dos gêneros musicais.
 
-Logo ou nome do app.
-
-Links de navegação (Início, Hábitos, Configurações).
-
-Botão de alternar entre Modo Claro / Modo Escuro.
-
-Seção Principal (Dashboard Grid):
-
-Card de Boas-Vindas / Clima: Exibe a cidade, temperatura atual (ex: 28°C), ícone de sol/chuva e uma frase motivacional do dia.
-
-Card de Hábitos Diários (Checklist): Uma lista com caixas de seleção customizadas (checkboxes) para hábitos como: "Beber 2L de água", "Estudar 1h de programação", "Caminhada de 30 min".
-
-Card de Tarefas Rápidas (To-Do): Espaço para adicionar e listar tarefas pendentes.
-
-Card de Pomodoro / Foco: Um relógio estático simulando um timer de estudos com botões de "Iniciar" e "Pausar".
-
-🎨 Desafios de CSS para praticar:
-Variáveis CSS (:root): Crie uma paleta de cores para o modo claro e fácil de inverter para o modo escuro alterando apenas algumas variáveis.
-
-Glassmorphism: Use background: rgba(255, 255, 255, 0.1); com backdrop-filter: blur(10px); para dar um visual moderno de vidro sobre um fundo gradiente colorido.
-
-Responsividade (@media queries): Garanta que no celular os cards fiquem empilhados um abaixo do outro, e no computador fiquem lado a lado em formato de grade.
-
-Transições suaves: Adicione transition: all 0.3s ease; nos botões e cards para quando o mouse passar por cima (:hover).
+🎶 Universo Musical: conhecimento, cultura e música em um só lugar!
